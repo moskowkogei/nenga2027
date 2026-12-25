@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>謹賀新年 2027</title>
+<meta name="description" content="机の上に、羊を呼びます。">
+<!-- LINEなどに貼ったときの表示。画像は、開くまでのお楽しみとして指定していない -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="謹賀新年 2027">
+<meta property="og:description" content="机の上に、羊を呼びます。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600&amp;family=Zen+Maru+Gothic:wght@700&amp;display=swap">
+<style>
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { background: #ffffff; color: #342512; font-family: "Hiragino Sans", "Noto Sans JP", sans-serif; }
+
+.top { position: relative; container-type: size; overflow: hidden; }
+.top > * { position: absolute; transform: translate(-50%, -50%); margin: 0; }
+.top .t { white-space: pre; line-height: 1.45; text-align: center; font-weight: inherit; }
+.top .t.v { writing-mode: vertical-rl; line-height: 1.3; letter-spacing: .06em; text-align: start; }
+.top .credit { left: 50%; top: 97.2%; width: max-content; max-width: 92%; font: 11px/1.4 "Hiragino Sans", "Noto Sans JP", sans-serif; text-align: center; pointer-events: none; }
+.top .m { aspect-ratio: 1; }
+.top .m canvas { display: block; width: 100% !important; height: 100% !important; touch-action: pan-y; }
+.top .b { display: flex; align-items: center; justify-content: center; min-height: max(var(--tap, 44px), 2.9em); padding: .3em 1em; border: 0; line-height: 1.3; text-align: center; text-decoration: none; cursor: pointer; }
+.top .b svg { flex: none; width: 1.5em; height: 1.5em; margin-right: .3em; }
+.top .b.both { padding: .3em .6em; }
+.top .b.ic { min-width: var(--tap, 44px); min-height: var(--tap, 44px); aspect-ratio: 1; padding: 0; }
+.top .b.ic svg { width: 72%; height: 72%; margin: 0; }
+.top .b:disabled { opacity: .6; }
+.top .b:focus-visible { outline: 3px solid #1668dc; outline-offset: 3px; }
+.top { width: min(100vw, 62vh); height: 100vh; height: 100dvh; margin: 0 auto; }
+#loading, #note { position: fixed; left: 50%; transform: translateX(-50%); margin: 0; width: max-content; max-width: 88vw; font-size: 13px; line-height: 1.6; text-align: center; padding: 4px 12px; border-radius: 12px; background: rgba(255,255,255,.86); }
+#loading { top: 50%; } #note { bottom: calc(6px + env(safe-area-inset-bottom)); }
+#note:empty { display: none; }
+/* iPhoneは「rel=arのリンクの中に画像だけ」が起動条件なので、ボタンに透明な画像を重ねる */
+.top a.ql { z-index: 2; } .top a.ql img { display: block; width: 100%; height: 100%; }
+dialog { width: min(88vw, 420px); padding: 28px 24px 20px; border: 0; border-radius: 18px; white-space: pre-wrap; line-height: 1.8; } dialog::backdrop { background: rgba(0,0,0,.5); }
+.omir { display: block; margin-bottom: 10px; text-align: center; font-size: 2.6rem; line-height: 1.3; letter-spacing: .1em; }
+dialog button { display: block; min-height: 44px; margin: 18px auto 0; padding: 0 28px; border: 0; border-radius: 22px; background: #342512; color: #fff; font: inherit; }
+#overlay { position: fixed; inset: 0; z-index: 10; touch-action: none; user-select: none; -webkit-user-select: none; }
+#overlay p { margin: 0; border-radius: 16px; background: rgba(36, 26, 14, .8); color: #fff; pointer-events: none; }
+#overlay #msg { position: absolute; left: 16px; right: 16px; bottom: calc(92px + env(safe-area-inset-bottom)); width: fit-content; max-width: 24em; margin: 0 auto; padding: 10px 18px; text-align: center; line-height: 1.6; text-wrap: balance; }
+#overlay #count { position: absolute; left: 16px; top: calc(16px + env(safe-area-inset-top)); padding: 10px 16px; font-weight: 700; }
+#overlay button { position: absolute; min-height: 48px; padding: 0 22px; border: 0; border-radius: 24px; background: #fff; color: #342512; font: inherit; font-weight: 700; }
+#close { top: calc(16px + env(safe-area-inset-top)); right: 16px; }
+#redo { bottom: calc(28px + env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main class="top"><div class="m" data-k="model" id="stage" role="img" aria-label="ARで現れるキャラクターの3D" style="left:50%;top:52%;width:92%"></div><h1 class="t" data-k="title" style="left:50%;top:11%;font:14cqw &quot;Shippori Mincho&quot;, &quot;Hiragino Sans&quot;, &quot;Noto Sans JP&quot;, sans-serif;line-height:1.45;color:#342512">謹賀新年</h1><p class="t" data-k="desc" style="left:50%;top:19%;font:8.4cqw &quot;Shippori Mincho&quot;, &quot;Hiragino Sans&quot;, &quot;Noto Sans JP&quot;, sans-serif;line-height:1.45;color:#342512">2027</p><button type="button" class="b ar" data-k="ar" style="left:50%;top:87%;width:78%;border-radius:2.5em;background:#c2321f;color:#ffffff;font:5cqw &quot;Zen Maru Gothic&quot;, &quot;Hiragino Sans&quot;, &quot;Noto Sans JP&quot;, sans-serif" hidden>ARで見る</button></main>
+<p id="loading">ひつじを呼んでいます…</p>
+<p id="note" role="status"></p>
+<dialog id="dlg"><div id="dlgt"></div><form method="dialog"><button>とじる</button></form></dialog>
+<div id="overlay" hidden>
+  <p id="count" hidden></p>
+  <button id="close" type="button">終了</button>
+  <p id="msg" role="status"></p>
+  <button id="redo" type="button" hidden>置き直す</button>
+</div>
+<script>window.AR = {"name":"ひつじ","unit":"匹","cm":10,"shade":0.3,"kinds":{},"mood":"normal","fortunes":[],"tap":"hop","tapText":"鳴きます","herd":1,"voice":{"lag":0.09,"hold":0.12},"dir":1.5707963267948966,"variants":[{"wool":"#e4e2dc"}],"view":{"at":[0,3.871196240346129,0],"d":33.6},"ver":"my2vzwjp"};</script>
+<script type="module" src="app.min.js?v=my2vzwjp"></script>
+</body>
+</html>

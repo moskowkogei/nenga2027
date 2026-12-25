@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>QRコード</title>
+<script src="qrcode.js"></script>
+<style>body{margin:0;padding:40px 24px;text-align:center;color:#342512;background:#fff;font-family:"Hiragino Sans","Noto Sans JP",sans-serif}#qr svg{width:min(80vw,320px);height:auto}#url{overflow-wrap:anywhere}button{min-height:48px;margin:6px;padding:0 24px;border:0;border-radius:24px;background:#342512;color:#fff;font:inherit;cursor:pointer}@media print{button{display:none}}</style></head>
+<body><h1 style="font-size:1.3rem">謹賀新年 2027</h1><div id="qr"></div><p id="url"></p><button type="button" id="save">画像を保存(SVG)</button><button type="button" id="print">印刷</button>
+<script>
+const url = new URL('./', location.href).href, out = document.getElementById('url');
+if (location.protocol !== 'https:') { out.textContent = 'このページをWebに公開してから開くと、QRコードが表示されます。'; document.querySelectorAll('button').forEach((b) => { b.hidden = true; }); }
+else {
+  const q = qrcode(0, 'M'); q.addData(url); q.make(); const svg = q.createSvgTag({ cellSize: 8, margin: 32, scalable: true });
+  document.getElementById('qr').innerHTML = svg; out.textContent = url;
+  document.getElementById('save').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' })); a.download = 'qr.svg'; a.click(); };
+  document.getElementById('print').onclick = () => window.print();
+}
+</script></body></html>
